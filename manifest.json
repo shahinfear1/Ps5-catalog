@@ -1,0 +1,26 @@
+{
+  "name": "PSLOOP Game Catalog",
+  "short_name": "PSLOOP",
+  "description": "پنل کاتالوگ و انتخاب بازی PS4 و PS5 فروشگاه PSLOOP",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
+  "dir": "rtl",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
